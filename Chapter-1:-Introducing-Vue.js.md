@@ -10,7 +10,7 @@ Vue.js is a library that enables us to add that interactive behavior and functio
 
 ### MVC (Model-View-Controller) Pattern
 Rules on how the model, view, and controller interacted.
-
+![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/MVC%20Pattern.png)
 
 
 
