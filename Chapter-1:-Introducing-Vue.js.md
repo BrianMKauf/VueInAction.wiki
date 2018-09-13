@@ -15,3 +15,18 @@ Rules on how the model, view, and controller interacted.
 ### MVVM (model-view-view-model) pattern
 
 ![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/MVVM%20Pattern.png)
+
+
+### Reactive Application
+For a web application to be reactive, it must:
+
+* Observe changes in application state
+* Propagate change notification throughout the application
+* Automatically render views in response to changes in state
+* Provide timely feedback for user interactions
+
+MVVM and Reactive share the intention to provide a more responsive, reliable experience to the users of an application.
+
+Vue is a progressive framework, which means that it can be incorporated into an existing webpage for very simple tasks, or that it can be used entirely as the basis for your large-scale web application.
+
+![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/Vue%20Instance.png)
