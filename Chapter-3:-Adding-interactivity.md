@@ -36,3 +36,24 @@ Try to wrap multiple elements within a div and use v-show once, versus using v-s
 ### v-if and v-else
 
 ![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/V_If_Directive.png)
+
+The `v-else` must be placed directly after the other `v-if` element.
+
+Similar to the v-show, you want v-if & v-else to be attached to a single element.
+
+## Javascript ES6(ES2015) Notes
+### ternary operation
+
+Shortcut for the if statement. i.e. `this.showProduct ? false : true;`
+
+### method
+
+The `function()` declaration is optional:
+
+* ` addToCart: function () {
+                this.cart.push(this.product.id);
+            }`
+* ` addToCart() {
+                this.cart.push(this.product.id);
+            }`
+
