@@ -23,3 +23,12 @@ To display text within an element, use: `<xxx v-text="string to display"></xxx>`
 
 A hook is just a function that gets "hooked" onto some part of the Vue library's code. Whenever Vue reaches that part of the code during execution, it calls the function you define or continues along if there's nothing to do.
 
+
+### v-text
+`v-text=`  
+Updates the element’s textContent. If you need to update the part of textContent, you should use {{ Mustache }} interpolations.
+
+### v-bind
+`v-bind:Src` - used to bind the image path to the src of the img tag
+
+Use this because the element attribute cannot be bound using simple text interpolations. Any valid element attribute can be bound using the v-bind directive. There are special cases for styles, classnames, and some other scenarios
