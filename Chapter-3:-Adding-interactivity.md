@@ -16,4 +16,14 @@ Use the `v-on` directive to bind a snippet of Javascript, or a function to a DOM
 
 ##### You can replace `v-on` with `@` if desired
 
+### Computed Property
+Can be bound to the DOM just like any other property defined by our instance, but they typically provide functionality to derive new information from the current state of an application.
+
+Think of the properties in the data object as representing data we store in the database, and computed properties as dynamic values that are used primarily within the context of our view. (Just a rule of thumb)
+
+For example, take a persons first or last name. This is commonly stored in a database. However, it would be redundant and error prone to store their full name. If we wanted to display their name a computed property would a great way to do it!
+
+Computed properties are typically calculated using instance data, their return value will be updated automatically when the underlying data changes.
+
+![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/Computed_Property_Data_Flow.png)
 
