@@ -45,3 +45,4 @@ Only use when the value is one you can trust
 ### Functions within filters
 You can filter data, to format it(such as a $ amount). Put the filter function within `filters` of the Vue constructor, then you can pipe the data into the filter, such as {{product.price | formatPrice}}
 
+To view objects within the data store in the console of the browser, you can find the objects in `webstore`
