@@ -29,6 +29,16 @@ A hook is just a function that gets "hooked" onto some part of the Vue library's
 Updates the element’s textContent. If you need to update the part of textContent, you should use {{ Mustache }} interpolations.
 
 ### v-bind
-`v-bind:Src` - used to bind the image path to the src of the img tag
+`v-bind:Src`
 
 Use this because the element attribute cannot be bound using simple text interpolations. Any valid element attribute can be bound using the v-bind directive. There are special cases for styles, classnames, and some other scenarios
+
+### v-html
+ 
+HTML directive, outputs as html, not text
+Only use when the value is one you can trust
+
+### Mustache interpolations
+
+{{ text-goes-here }}
+
