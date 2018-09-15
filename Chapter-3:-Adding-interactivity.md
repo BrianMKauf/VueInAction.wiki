@@ -27,3 +27,12 @@ Computed properties are typically calculated using instance data, their return v
 
 ![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/Computed_Property_Data_Flow.png)
 
+### v-show
+
+Sets the elements display property to none if the result is false. This hides the element and its contents from view. It is still present within the DOM. When the expression is true, the inline style is removed.
+
+Try to wrap multiple elements within a div and use v-show once, versus using v-show multiple times if possible.
+
+### v-if and v-else
+
+![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/.V_If_Directive.png)
