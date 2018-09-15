@@ -35,4 +35,4 @@ Try to wrap multiple elements within a div and use v-show once, versus using v-s
 
 ### v-if and v-else
 
-![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/.V_If_Directive.png)
+![](https://github.com/BrianMKauf/VueInAction/blob/master/Images/V_If_Directive.png)
