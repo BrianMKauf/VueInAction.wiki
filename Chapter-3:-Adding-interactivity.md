@@ -41,6 +41,23 @@ The `v-else` must be placed directly after the other `v-if` element.
 
 Similar to the v-show, you want v-if & v-else to be attached to a single element.
 
+
+### v-show vs v-if/v-else
+
+* `v-show` directive hides or shows an element using CSS
+* `v-if/v-else` directive removes the content from the DOM completely”
+
+Use v-show when:
+* There is no else case
+
+Use v-if/else when:
+* This or that
+
+
+### Computed properties vs methods
+
+“Computed properties are useful when you’re trying to derive a value of some sort. The value will be automatically updated whenever any of its underlying values are updated. It’s also cached so to avoid repetitively calculating a value that doesn’t need to be recalculated when it hasn’t changed, like in a loop. On the other hand, methods are just functions bound to the Vue instance. They only evaluate when they are explicitly called. Unlike computed properties, methods accept parameters. Computed properties cannot accept parameters. Methods are useful in the same situations any JavaScript functions would be useful.
+
 ## Javascript ES6(ES2015) Notes
 ### ternary operation
 
@@ -56,4 +73,6 @@ The `function()` declaration is optional:
 * ` addToCart() {
                 this.cart.push(this.product.id);
             }`
+
+
 
